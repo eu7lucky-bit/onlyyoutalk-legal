@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>온리유톡 서비스 이용약관 (OnlyYouTalk Terms of Service)</title>
+  <meta name="description" content="온리유톡(OnlyYouTalk) 서비스 이용약관 — 무료 개인 베타 메신저의 계정·소셜 로그인·탈퇴, 일·돈·직급 차단과 신고·차단, 금지행위, 무료 베타 면책, 개인정보 보호 안내." />
+  <link rel="icon" type="image/png" href="icon-512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FFF8F1;
+      --surface: #FFFFFF;
+      --soft: #FFF0E4;
+      --line: #F1DFD0;
+      --text: #402F29;
+      --muted: #8B7369;
+      --accent: #E88766;
+      --accent-strong: #C9643F;
+      --sage: #5C836B;
+      --sage-soft: #E5F1E9;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: linear-gradient(180deg, #FFF8F1 0%, #FFEFE2 100%);
+      color: var(--text);
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 70px; }
+    header.hero {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 26px;
+      padding: 26px 24px 22px;
+      box-shadow: 0 8px 24px rgba(102, 66, 48, 0.07);
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.5px; font-family: "Jua", "Pretendard", "Apple SD Gothic Neo", system-ui, sans-serif; font-weight: 400; }
+    .hero p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .hero .meta { margin-top: 12px; font-size: 13px; color: var(--accent-strong); font-weight: 700; }
+    nav.links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      color: var(--accent-strong);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--soft); border-color: var(--accent); }
+    section.card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 22px;
+      padding: 20px 22px;
+      margin-top: 14px;
+      box-shadow: 0 4px 14px rgba(102, 66, 48, 0.05);
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; letter-spacing: -0.3px; }
+    h3 { font-size: 15px; margin: 14px 0 6px; color: var(--accent-strong); }
+    p { margin: 6px 0; font-size: 14.5px; }
+    ul, ol { margin: 6px 0 6px; padding-left: 20px; }
+    li { margin: 4px 0; font-size: 14.5px; }
+    .note {
+      background: var(--soft);
+      border-radius: 14px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      color: #6B4A3A;
+      margin-top: 10px;
+    }
+    .toc { columns: 2; column-gap: 22px; }
+    @media (max-width: 520px) { .toc { columns: 1; } }
+    .toc li { font-size: 13.5px; margin: 2px 0; }
+    a { color: var(--accent-strong); font-weight: 700; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 22px; }
+    code { background: var(--soft); border-radius: 6px; padding: 1px 6px; font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>온리유톡 서비스 이용약관</h1>
+      <p>피드·숏폼·광고 0%, 전화번호 없이 마음만 나누는 순정 메신저 <strong>온리유톡(OnlyYouTalk)</strong></p>
+      <div class="meta">시행일: 2026년 12월 28일 · 버전 1.0 (앱 v6.0 베타 기준)</div>
+      <nav class="links" aria-label="문서 바로가기">
+        <a class="btn" href="index.html">홈으로</a>
+        <a class="btn" href="privacy-policy.html">개인정보처리방침</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>차례</h2>
+      <ol class="toc">
+        <li><a href="#a1">목적</a></li>
+        <li><a href="#a2">정의</a></li>
+        <li><a href="#a3">약관의 게시와 변경</a></li>
+        <li><a href="#a4">계정과 로그인</a></li>
+        <li><a href="#a5">서비스의 내용 (무료 개인 베타)</a></li>
+        <li><a href="#a6">일·돈·직급 차단 규칙</a></li>
+        <li><a href="#a7">신고와 차단</a></li>
+        <li><a href="#a8">금지행위</a></li>
+        <li><a href="#a9">이용자의 콘텐츠와 지식재산권</a></li>
+        <li><a href="#a10">이용 제한 · 해지 · 탈퇴</a></li>
+        <li><a href="#a11">개인정보 보호</a></li>
+        <li><a href="#a12">서비스 변경·중단과 책임의 제한</a></li>
+        <li><a href="#a13">준거법 및 분쟁 해결</a></li>
+        <li><a href="#a14">문의처</a></li>
+      </ol>
+    </section>
+
+    <section class="card" id="a1">
+      <h2>제1조 (목적)</h2>
+      <p>이 약관은 온리유톡(OnlyYouTalk, 이하 "서비스")의 운영자(이하 "운영자")와 서비스를 이용하는 분(이하 "이용자") 사이에 서비스 이용 조건과 절차, 운영자와 이용자의 권리·의무 및 책임 사항을 정하는 것을 목적으로 합니다.</p>
+    </section>
+
+    <section class="card" id="a2">
+      <h2>제2조 (정의)</h2>
+      <ul>
+        <li><strong>"서비스"</strong>란 운영자가 제공하는 메신저 앱 <strong>온리유톡(OnlyYouTalk)</strong>(패키지명 <code>com.onlyyoutalk.app</code>) 및 관련 웹 페이지를 말합니다.</li>
+        <li><strong>"이용자"</strong>란 이 약관에 따라 서비스를 이용하는 분을 말합니다.</li>
+        <li><strong>"계정"</strong>이란 소셜 로그인(카카오·구글·네이버) 또는 익명(체험) 시작으로 만들어진 온리유톡 이용 식별자와 그에 연결된 프로필·대화 정보를 말합니다.</li>
+        <li><strong>"콘텐츠"</strong>란 이용자가 서비스에서 보내거나 저장하는 메시지, 사진 설명, 닉네임, @아이디 등 모든 내용물을 말합니다.</li>
+        <li><strong>"초대 코드"</strong>란 전화번호 없이 같은 대화방에 들어올 수 있도록 발급되는 6자리 코드를 말합니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a3">
+      <h2>제3조 (약관의 게시와 변경)</h2>
+      <ul>
+        <li>이 약관은 서비스 앱 안과 이 페이지(<a href="terms.html">온리유톡 서비스 이용약관</a>)에 게시합니다.</li>
+        <li>운영자는 필요한 경우 약관을 변경할 수 있으며, 변경되는 약관은 시행일 최소 7일 전에 앱 업데이트 노트와 이 페이지에 게시합니다. 이용자에게 불리한 중요한 변경은 최소 30일 전에 앱 안에서 다시 안내합니다.</li>
+        <li>변경된 약관의 시행일 이후에도 서비스를 계속 이용하면 변경된 약관에 동의한 것으로 봅니다. 동의하지 않는 경우 이용자는 언제든 서비스 이용을 중단하고 계정을 삭제할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a4">
+      <h2>제4조 (계정과 로그인)</h2>
+      <ul>
+        <li>이용자는 다음 두 가지 방법 중 하나로 서비스를 시작할 수 있습니다.
+          <ol>
+            <li><strong>소셜 로그인</strong>: 카카오·구글·네이버 계정으로 로그인합니다. 이 경우 계정 식별과 기기 변경·앱 재설치 시 백업·복구를 위해 제공자, 제공자 고유 식별자, 이메일 주소, 닉네임(이름), 프로필 사진 주소(제공되는 경우)만 최소한으로 수집합니다. <strong>전화번호는 요청하지도 수집하지도 않습니다.</strong></li>
+            <li><strong>익명(체험) 시작</strong>: 로그인 없이 임의의 익명 식별자로 시작합니다. 이메일 주소를 받지 않으며, 앱을 삭제하거나 기기를 바꾸면 기존 대화를 복구할 수 없습니다.</li>
+          </ol>
+        </li>
+        <li>이용자는 자신의 소셜 계정을 안전하게 관리할 책임이 있으며, 타인의 계정이나 명의를 도용해서는 안 됩니다.</li>
+        <li>운영자는 비밀번호를 받거나 저장하지 않습니다. 소셜 로그인은 각 제공자(카카오·구글·네이버)의 안전한 로그인 화면에서 진행됩니다.</li>
+        <li>이용자는 설정에서 언제든 닉네임·@아이디를 바꿀 수 있고, 소셜 계정을 연결해 백업 상태를 확인할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a5">
+      <h2>제5조 (서비스의 내용 — 무료 개인 베타)</h2>
+      <ul>
+        <li>온리유톡은 <strong>개인이 무료로 운영하는 베타 메신저</strong>입니다. 인앱 결제와 광고가 없으며, 이용자에게 별도의 이용 요금을 받지 않습니다.</li>
+        <li>서비스는 1:1 실시간 대화방(6자리 초대 코드로 입장), 폴더 정리(전체 / 내 사람 / 가족 / 단짝), 폴더·방별 알림 설정, 조용히(무알림) 보내기, 읽음 표시·입력 중 표시 설정, 사진·메시지 전송, 신고·차단·차단 목록 관리, 계정·데이터 삭제 등의 기능을 제공합니다.</li>
+        <li>베타 기간에는 기능이 추가·변경·중단될 수 있으며, 운영자는 서비스의 전부 또는 일부를 변경하거나 종료할 수 있습니다. 중요한 변경은 앱 안 또는 이 페이지에서 안내합니다.</li>
+        <li>운영자는 베타 기간의 데이터 백업·복구를 보장하지 않습니다. 소중한 내용은 이용자가 따로 보관해 주세요.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a6">
+      <h2>제6조 (온리유톡의 대화 규칙 — 일·돈·직급 차단)</h2>
+      <p>온리유톡은 일과 돈, 직급 이야기에서 벗어나 따뜻한 대화만 나눌 수 있도록 다음 규칙을 앱과 서버에서 함께 지킵니다.</p>
+      <ul>
+        <li>직급·직책(사원부터 회장까지, 대표·팀장·실장·점장·교수님·인턴·알바·상사 등), 회사·일(회의·야근 등), 돈(월급·송금·대출·결제 등)과 관련된 표현은 메시지로 전송할 수 없으며, 서버에서도 걸러집니다.</li>
+        <li>띄어쓰기, 점, 특수문자 등을 넣어 규칙을 우회하려는 시도도 차단됩니다.</li>
+        <li>이용자는 차단된 표현을 억지로 우회하거나 규칙을 회피할 목적으로 서비스를 이용해서는 안 됩니다.</li>
+        <li>차단 기능은 따뜻한 대화 공간을 지키기 위한 것으로, 운영자는 차단 규칙을 합리적인 범위에서 조정할 수 있습니다.</li>
+      </ul>
+      <div class="note">이 규칙은 운영자가 제공하는 서비스 기능이며, 이용자 사이의 사적인 약속을 강제하는 것은 아닙니다. 다만 서버를 우회하는 방법으로 규칙을 어기는 행위는 금지행위에 해당할 수 있습니다.</div>
+    </section>
+
+    <section class="card" id="a7">
+      <h2>제7조 (신고와 차단)</h2>
+      <ul>
+        <li>이용자는 불편하거나 부적절한 상대를 대화방 메뉴 또는 메시지에서 <strong>신고</strong>하거나 <strong>차단</strong>할 수 있습니다.</li>
+        <li>신고 시 신고한 사람, 신고 사유, 작성 내용이 기록되며, 운영자는 신고 내용을 확인해 필요한 조치를 할 수 있습니다.</li>
+        <li>차단한 상대의 메시지와 대화방은 숨겨지며, 설정 → 차단 목록 관리에서 언제든 차단을 해제할 수 있습니다.</li>
+        <li>허위 신고나 보복 목적의 신고는 제한될 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a8">
+      <h2>제8조 (금지행위)</h2>
+      <p>이용자는 다음 행위를 해서는 안 됩니다.</p>
+      <ul>
+        <li>법령에 위반되거나 불법·유해한 정보를 유포하는 행위</li>
+        <li>타인을 괴롭히거나 모욕·협박·혐오·차별·성적 수치심을 주는 행위</li>
+        <li>스팸, 광고, 피싱, 사기, 불법 도박·도박 유도 등 영리·불법 목적의 메시지를 보내는 행위</li>
+        <li>타인을 사칭하거나 허위 사실을 퍼뜨려 타인에게 피해를 주는 행위</li>
+        <li>초대 코드를 무단으로 유포하거나 악용하는 행위</li>
+        <li>타인의 개인정보를 동의 없이 수집·유포하거나 사생활을 침해하는 행위</li>
+        <li>서비스를 역설계·복제·변조하거나, 비정상적인 방법으로 접근·자동화·과도한 요청으로 서비스 운영을 방해하는 행위</li>
+        <li>아동·청소년에게 유해한 내용을 전송하거나 만 14세 미만 아동의 개인정보를 부적절하게 다루는 행위</li>
+        <li>그 밖에 운영자가 합리적으로 판단할 때 서비스의 건전한 운영을 해치는 행위</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a9">
+      <h2>제9조 (이용자의 콘텐츠와 지식재산권)</h2>
+      <ul>
+        <li>이용자가 서비스에서 보내거나 저장한 콘텐츠의 권리는 이용자에게 있습니다.</li>
+        <li>운영자는 서비스 제공(대화 전달·표시, 신고·차단 처리, 백업·복구, 계정 삭제)에 필요한 범위에서만 콘텐츠를 저장·처리하며, 광고·판매 등 다른 목적으로 이용하지 않습니다.</li>
+        <li>온리유톡의 이름, 로고, 마스코트, 디자인, 앱과 서버의 코드 등 운영자가 만든 지식재산권은 운영자에게 있습니다. 이용자는 운영자의 사전 허락 없이 이를 복제·배포·상업적으로 이용할 수 없습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a10">
+      <h2>제10조 (이용 제한 · 해지 · 탈퇴)</h2>
+      <ul>
+        <li>이용자는 언제든 앱의 <strong>설정 → 내 계정·데이터 삭제</strong>에서 확인 절차를 거쳐 계정과 모든 데이터를 삭제하고 이용을 종료할 수 있습니다.</li>
+        <li>삭제되는 범위는 내가 보낸 메시지, 내 프로필(닉네임·@아이디)과 대화방 참여 정보, 내가 만든 방 중 남은 사람이 없는 빈 대화방, 내 신고·차단 기록, 온리유톡 로그인 계정 자체입니다. 카카오·구글·네이버 계정 자체는 삭제되지 않습니다.</li>
+        <li>운영자는 이용자가 이 약관이나 금지행위를 위반한 경우 경고, 메시지 삭제, 이용 제한, 계정 정지 등의 조치를 할 수 있습니다. 다만 가능한 한 먼저 안내하고 소명할 기회를 주도록 노력합니다.</li>
+        <li>앱을 삭제했는데 계정 데이터도 함께 지우고 싶은 경우, <a href="#a14">문의처</a>로 닉네임과 @아이디(또는 로그인한 소셜 계정의 이메일)를 알려 주시면 본인 확인 후 삭제해 드립니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a11">
+      <h2>제11조 (개인정보 보호)</h2>
+      <p>운영자는 이용자의 개인정보를 소중히 다루며, 수집 항목·이용 목적·보관 기간·파기·제3자 제공 및 처리 위탁 등 자세한 내용은 <a href="privacy-policy.html">온리유톡 개인정보처리방침</a>에서 확인할 수 있습니다. 개인정보처리방침은 이 약관과 함께 적용됩니다.</p>
+      <div class="note">온리유톡은 전화번호·주소록·위치 정보를 수집하지 않으며, 광고·추적 도구를 사용하지 않습니다.</div>
+    </section>
+
+    <section class="card" id="a12">
+      <h2>제12조 (서비스 변경·중단과 책임의 제한)</h2>
+      <ul>
+        <li>온리유톡은 <strong>무료 개인 베타 서비스</strong>로, 운영자는 서비스의 정확성·완전성·지속적인 제공을 보장하지 않습니다.</li>
+        <li>운영자는 천재지변, 통신 장애, 서버·호스팅 이용약관 변경, 제3자 서비스(Supabase, 카카오, 구글, 네이버 등)의 장애·정책 변경, 운영상·기술상 필요 등으로 서비스의 전부 또는 일부를 변경·중단할 수 있으며, 이에 대해 별도의 보상을 하지 않습니다.</li>
+        <li>운영자는 이용자 간 대화 내용이나 이용자 사이에 발생한 분쟁에 개입하지 않으며, 이에 대한 책임을 지지 않습니다. 다만 신고가 접수된 경우 운영자는 확인 후 필요한 조치를 할 수 있습니다.</li>
+        <li>운영자는 고의 또는 중대한 과실이 없는 한, 서비스 이용으로 발생한 간접적·특별손해나 기대 이익의 상실에 대해 책임을 지지 않습니다.</li>
+        <li>이용자가 안전하게 관리하지 않은 소셜 계정의 도용, 기기 분실, 익명(체험) 계정의 기기 변경 등 이용자 자신의 사정으로 발생한 손해에 대해 운영자는 책임을 지지 않습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a13">
+      <h2>제13조 (준거법 및 분쟁 해결)</h2>
+      <ul>
+        <li>이 약관은 대한민국 법률에 따라 해석되고 적용됩니다.</li>
+        <li>서비스 이용과 관련하여 분쟁이 생긴 경우, 운영자와 이용자는 성실하게 협의하여 해결하도록 노력합니다.</li>
+        <li>협의로 해결되지 않는 분쟁은 대한민국 법률에 따른 관할 법원에 제기할 수 있습니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="a14">
+      <h2>제14조 (문의처)</h2>
+      <ul>
+        <li>서비스 이름: <strong>온리유톡(OnlyYouTalk)</strong> · 패키지명: <code>com.onlyyoutalk.app</code></li>
+        <li>이메일: <a href="mailto:eu.7lucky@gmail.com">eu.7lucky@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>부칙</h2>
+      <p>이 약관은 <strong>2026년 12월 28일</strong>부터 시행합니다.</p>
+    </section>
+
+    <footer>© 2026 OnlyYouTalk. 이 페이지는 온리유톡 앱과 같은 따뜻한 마음으로 쓰였습니다.</footer>
+  </div>
+</body>
+</html>
