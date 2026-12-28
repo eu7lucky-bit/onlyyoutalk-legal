@@ -4,87 +4,161 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>온리유톡 개인정보처리방침 (OnlyYouTalk Privacy Policy)</title>
-  <meta name="description" content="온리유톡(OnlyYouTalk)은 전화번호를 수집하지 않습니다. 카카오·구글·네이버 소셜 로그인은 이메일·닉네임만 최소 수집, 광고·추적 없음, 앱에서 즉시 계정·데이터를 삭제할 수 있어요." />
+  <meta name="description" content="온리유톡(OnlyYouTalk)은 전화번호를 수집하지 않습니다. 카카오·구글·네이버 소셜 로그인은 이메일·닉네임만 최소 수집, 이모티콘 스튜디오·월간 페스티벌 기록, 광고·추적 없음, 앱에서 즉시 계정·데이터를 삭제할 수 있어요." />
+  <meta name="theme-color" content="#231942" />
+  <link rel="icon" type="image/png" href="icon-512.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #FFF8F1;
-      --surface: #FFFFFF;
-      --soft: #FFF0E4;
-      --line: #F1DFD0;
-      --text: #402F29;
-      --muted: #8B7369;
-      --accent: #E88766;
-      --accent-strong: #C9643F;
-      --sage: #5C836B;
-      --sage-soft: #E5F1E9;
+      --bg-1: #231942;
+      --bg-2: #3B2868;
+      --bg-3: #5E4B8B;
+      --text: #F6F2FF;
+      --muted: #B8A9DE;
+      --line: rgba(255, 255, 255, 0.13);
+      --line-strong: rgba(255, 255, 255, 0.24);
+      --glass: rgba(255, 255, 255, 0.08);
+      --glass-2: rgba(255, 255, 255, 0.14);
+      --violet: #7B5BF2;
+      --violet-deep: #5E3EE0;
+      --lav: #C4B5FD;
+      --mint: #9FE3C2;
+      --mint-soft: rgba(125, 227, 180, 0.15);
+      --rose: #FF9FB0;
+      --rose-soft: rgba(255, 143, 163, 0.16);
+      --shadow: 0 10px 30px rgba(10, 4, 30, 0.35);
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
-      background: linear-gradient(180deg, #FFF8F1 0%, #FFEFE2 100%);
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 48%, var(--bg-3) 100%) fixed;
       color: var(--text);
-      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", sans-serif;
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
+      position: relative;
+      overflow-x: hidden;
     }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 28px 18px 70px; }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.7;
+      background-image:
+        radial-gradient(1.4px 1.4px at 8% 12%, rgba(255,255,255,0.85) 50%, transparent 51%),
+        radial-gradient(1.1px 1.1px at 22% 28%, rgba(255,255,255,0.7) 50%, transparent 51%),
+        radial-gradient(1.6px 1.6px at 37% 8%, rgba(255,255,255,0.8) 50%, transparent 51%),
+        radial-gradient(1px 1px at 52% 22%, rgba(255,255,255,0.65) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 68% 6%, rgba(255,255,255,0.85) 50%, transparent 51%),
+        radial-gradient(1.1px 1.1px at 81% 19%, rgba(255,255,255,0.7) 50%, transparent 51%),
+        radial-gradient(1.6px 1.6px at 93% 10%, rgba(255,255,255,0.8) 50%, transparent 51%),
+        radial-gradient(1px 1px at 14% 44%, rgba(255,255,255,0.55) 50%, transparent 51%),
+        radial-gradient(1.3px 1.3px at 46% 38%, rgba(255,255,255,0.6) 50%, transparent 51%),
+        radial-gradient(1px 1px at 74% 41%, rgba(255,255,255,0.55) 50%, transparent 51%),
+        radial-gradient(1.4px 1.4px at 90% 52%, rgba(255,255,255,0.65) 50%, transparent 51%),
+        radial-gradient(1px 1px at 6% 68%, rgba(255,255,255,0.5) 50%, transparent 51%),
+        radial-gradient(1.2px 1.2px at 62% 66%, rgba(255,255,255,0.55) 50%, transparent 51%),
+        radial-gradient(1px 1px at 31% 82%, rgba(255,255,255,0.5) 50%, transparent 51%),
+        radial-gradient(1.4px 1.4px at 84% 88%, rgba(255,255,255,0.6) 50%, transparent 51%);
+    }
+    .wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 28px 18px 70px; }
     header.hero {
-      background: var(--surface);
-      border: 1.5px solid var(--line);
+      background: var(--glass);
+      border: 1px solid var(--line);
       border-radius: 26px;
-      padding: 26px 24px 22px;
-      box-shadow: 0 8px 24px rgba(102, 66, 48, 0.07);
+      padding: 28px 24px 22px;
+      box-shadow: var(--shadow);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
       text-align: center;
     }
-    .hero h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.5px; }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-family: "Hahmlet", "Nanum Myeongjo", "Noto Serif KR", "Noto Serif CJK KR", Georgia, serif;
+      font-weight: 700;
+      font-size: 27px;
+      letter-spacing: -0.5px;
+    }
     .hero p { margin: 0; color: var(--muted); font-size: 14.5px; }
-    .hero .meta { margin-top: 12px; font-size: 13px; color: var(--accent-strong); font-weight: 700; }
+    .hero .meta { margin-top: 12px; font-size: 13px; color: var(--lav); font-weight: 700; }
+    nav.links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: var(--glass);
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--glass-2); border-color: var(--lav); }
+    .btn.primary { background: linear-gradient(135deg, var(--violet) 0%, var(--lav) 100%); border-color: transparent; color: #ffffff; }
+    .btn.primary:hover { filter: brightness(1.06); }
     .chips { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 16px 0 6px; }
     @media (max-width: 520px) { .chips { grid-template-columns: 1fr; } }
     .chip {
-      background: var(--surface);
-      border: 1.5px solid var(--line);
+      background: var(--glass);
+      border: 1px solid var(--line);
       border-radius: 18px;
       padding: 13px 15px;
       font-size: 13.5px;
       font-weight: 700;
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
     }
-    .chip small { display: block; margin-top: 2px; font-weight: 600; color: var(--muted); font-size: 12.5px; }
+    .chip small { display: block; margin-top: 2px; font-weight: 600; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
     section.card {
-      background: var(--surface);
-      border: 1.5px solid var(--line);
+      background: var(--glass);
+      border: 1px solid var(--line);
       border-radius: 22px;
       padding: 20px 22px;
       margin-top: 14px;
-      box-shadow: 0 4px 14px rgba(102, 66, 48, 0.05);
+      box-shadow: var(--shadow);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
     }
-    h2 { font-size: 18px; margin: 0 0 10px; letter-spacing: -0.3px; }
-    h3 { font-size: 15px; margin: 14px 0 6px; color: var(--accent-strong); }
+    h2 { font-size: 18px; margin: 0 0 10px; letter-spacing: -0.3px; color: #ffffff; }
+    h3 { font-size: 15px; margin: 14px 0 6px; color: var(--lav); }
     p { margin: 6px 0; font-size: 14.5px; }
     ul { margin: 6px 0 6px; padding-left: 20px; }
+    ol { margin: 6px 0 6px; padding-left: 20px; }
     li { margin: 4px 0; font-size: 14.5px; }
     .note {
-      background: var(--soft);
+      background: rgba(196, 181, 253, 0.13);
+      border: 1px solid rgba(196, 181, 253, 0.22);
       border-radius: 14px;
       padding: 11px 14px;
       font-size: 13.5px;
-      color: #6B4A3A;
+      color: #E9E2FF;
       margin-top: 10px;
     }
     table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
     th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 9px 8px; vertical-align: top; }
     th { color: var(--muted); font-weight: 700; white-space: nowrap; }
-    .ok { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--sage-soft); color: var(--sage); font-size: 12px; font-weight: 800; margin-right: 4px; }
-    .no { display: inline-block; padding: 2px 10px; border-radius: 999px; background: #FCE8EC; color: #B75D6E; font-size: 12px; font-weight: 800; margin-right: 4px; }
-    a { color: var(--accent-strong); font-weight: 700; text-decoration: none; }
+    td { color: var(--text); }
+    .ok { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--mint-soft); color: var(--mint); font-size: 12px; font-weight: 800; margin-right: 4px; }
+    .no { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--rose-soft); color: var(--rose); font-size: 12px; font-weight: 800; margin-right: 4px; }
+    a { color: var(--lav); font-weight: 700; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    code { background: rgba(15, 8, 38, 0.4); border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; font-size: 12.5px; color: #E9E2FF; }
     footer { text-align: center; color: var(--muted); font-size: 12.5px; margin-top: 22px; }
     .steps { counter-reset: s; list-style: none; padding-left: 0; }
     .steps li { position: relative; padding-left: 34px; margin: 8px 0; }
     .steps li::before {
       counter-increment: s; content: counter(s);
       position: absolute; left: 0; top: 2px; width: 23px; height: 23px; border-radius: 50%;
-      background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 800;
+      background: linear-gradient(135deg, var(--violet) 0%, var(--lav) 100%);
+      color: #ffffff; font-size: 12.5px; font-weight: 800;
       display: flex; align-items: center; justify-content: center;
     }
   </style>
@@ -94,19 +168,24 @@
     <header class="hero">
       <h1>온리유톡 개인정보처리방침</h1>
       <p>피드·숏폼·광고 0%, 전화번호 없이 마음만 나누는 순정 메신저 <strong>온리유톡(OnlyYouTalk)</strong></p>
-      <div class="meta">시행일: 2026년 12월 28일 · 버전 1.1 (앱 v6.0 기준)</div>
+      <div class="meta">시행일: 2026년 12월 28일 · 버전 1.2 (앱 v7.0 기준)</div>
+      <nav class="links" aria-label="문서 바로가기">
+        <a class="btn" href="index.html">홈으로</a>
+        <a class="btn" href="terms.html">이용약관</a>
+      </nav>
     </header>
 
     <div class="chips">
       <div class="chip"><span class="no">전화번호</span> 수집하지 않아요<small>주소록·위치도 받지 않아요 · 소셜 로그인은 이메일·닉네임만</small></div>
       <div class="chip"><span class="no">광고·추적</span> 없어요<small>광고 SDK, 분석 도구, 맞춤형 광고 없음</small></div>
-      <div class="chip"><span class="ok">최소 수집</span> 닉네임과 (소셜 로그인 시) 이메일만<small>로그인 없이 익명 체험을 고르면 이메일도 받지 않아요</small></div>
+      <div class="chip"><span class="ok">최소 수집</span> 닉네임과 이메일만<small>카카오·구글·네이버 소셜 로그인으로만 시작해요</small></div>
       <div class="chip"><span class="ok">즉시 삭제</span> 앱 안에서 한 번에<small>설정 → 내 계정·데이터 삭제</small></div>
     </div>
 
     <section class="card">
       <h2>1. 한눈에 보기</h2>
-      <p>온리유톡은 <strong>전화번호·주소록·위치·결제 정보를 수집하지 않습니다.</strong> 로그인은 두 가지 방법이 있어요. ① <strong>소셜 로그인(카카오·구글·네이버)</strong>을 고르면 계정 식별과 기기 변경·재설치 시 백업·복구를 위해 <strong>이메일 주소·닉네임(이름)·제공자 고유 식별자</strong>만 최소한으로 받습니다. ② <strong>로그인 없이 익명(체험)으로 시작</strong>하면 임의로 만들어지는 익명 로그인 식별자만 쓰고 이메일 주소는 받지 않습니다. 두 경우 모두 사용자가 직접 정한 닉네임·@아이디와 대화 내용만 저장합니다.</p>
+      <p>온리유톡은 <strong>전화번호·주소록·위치·결제 정보를 수집하지 않습니다.</strong> 로그인은 <strong>카카오·구글·네이버 소셜 로그인</strong>만 사용해요. 계정 식별과 기기 변경·재설치 시 백업·복구를 위해 <strong>이메일 주소·닉네임(이름)·제공자 고유 식별자</strong>만 최소한으로 받습니다. 그 밖에는 사용자가 직접 정한 닉네임·@아이디, 대화 내용, 직접 만든 이모티콘만 저장합니다.</p>
+      <p>앱은 <strong>친구 · 채팅 · 이모티콘 · 설정</strong> 4개 탭으로 구성되어 있어요.</p>
       <div class="note">광고·숏폼·피드를 넣지 않으며, 광고 식별자나 이용 행태를 추적하는 분석 도구도 사용하지 않습니다.</div>
     </section>
 
@@ -116,30 +195,44 @@
       <table>
         <tr><th>항목</th><th>내용</th></tr>
         <tr><td>소셜 로그인 정보<br />(카카오·구글·네이버 로그인 시에만)</td><td>로그인한 제공자(카카오·구글·네이버), 제공자 고유 식별자, 이메일 주소, 닉네임(이름), 프로필 사진 주소(제공되는 경우). <strong>전화번호는 요청하지도 수집하지도 않습니다.</strong> 네이버 로그인은 이메일 제공에 동의하지 않은 경우 내부 식별용 임시 주소를 사용합니다.</td></tr>
-        <tr><td>익명 로그인 식별자<br />(로그인 없이 체험 시)</td><td>앱 첫 실행 시 자동으로 만들어지는 임의의 문자열(UUID). 개인을 특정할 수 없습니다.</td></tr>
-        <tr><td>프로필</td><td>사용자가 직접 입력한 닉네임, @아이디, 표시 설정(읽음 표시·입력 중 표시 등)</td></tr>
-        <tr><td>대화 정보</td><td>대화방 이름, 초대 코드, 보낸 메시지 본문·사진 설명, 보낸 시각, 조용히(무알림) 보내기 여부</td></tr>
-        <tr><td>신고·차단 기록</td><td>신고한 사람·신고 사유·작성 내용, 차단한 상대의 닉네임·@아이디와 차단한 시각</td></tr>
-        <tr><td>기기 내 설정</td><td>알림·읽음 표시·폴더 무음 등의 설정값 (기기에만 저장)</td></tr>
+        <tr><td>프로필</td><td>사용자가 직접 입력한 닉네임, @아이디, 프로필 사진(설정한 경우), 표시 설정(읽음 표시·입력 중 표시 등)</td></tr>
+        <tr><td>대화 정보</td><td>대화방 이름, 초대 코드, 보낸 메시지 본문·사진 설명, 보낸 시각, 조용히(무알림) 보내기 여부, 주고받은 이모티콘</td></tr>
+        <tr><td>이모티콘 스튜디오·<br />월간 페스티벌 정보</td><td>사용자가 직접 고른 사진 1장 또는 그림판으로 그린 이미지(256×256 정사각형 PNG 데이터 URL), 이모티콘 이름·짧은 문구, 이번 달 페스티벌 출품 여부(출품 시 전체 공개 / 미출품 시 나만 보기), 출품 월, 받은 투표 수와 내 투표 기록, 내 보관함(담기) 기록</td></tr>
+        <tr><td>신고·차단 기록</td><td>신고한 대상(사람 또는 이모티콘)·신고 사유·작성 내용, 차단한 상대의 닉네임·@아이디와 차단한 시각</td></tr>
+        <tr><td>기기 내 설정</td><td>알림·읽음 표시·입력 중 표시·조용히 보내기 기본값 등의 설정값 (기기에만 저장)</td></tr>
       </table>
       <h3>수집하지 않는 항목</h3>
       <ul>
         <li>전화번호 (소셜 로그인 동의 항목에서도 요청하지 않습니다)</li>
         <li>실명(별도로 입력받지 않음), 주민등록번호</li>
-        <li>주소록, 위치 정보, 기기 사진첩의 사진·영상 원본</li>
+        <li>주소록, 위치 정보, 기기 사진첩의 사진·영상 원본 (이모티콘 스튜디오에서 사용자가 직접 고른 사진 1장만 256×256 정사각형으로 변환해 사용합니다)</li>
         <li>광고 식별자(ADID) 및 제3자 광고·분석 SDK를 통한 이용 기록</li>
         <li>결제 정보(앱은 무료이며 인앱 결제가 없습니다)</li>
         <li>비밀번호 (소셜 로그인은 제공자의 인증 화면에서 진행되며, 온리유톡은 비밀번호를 받거나 저장하지 않습니다)</li>
       </ul>
-      <div class="note">이메일 주소는 <strong>소셜 로그인을 선택한 경우에만</strong> 계정 식별과 복구를 위해 수집됩니다. 로그인 없이 익명(체험)으로 시작하면 이메일 주소를 전혀 받지 않습니다.</div>
+      <div class="note">이메일 주소는 <strong>카카오·구글·네이버 소셜 로그인으로 시작한 경우에만</strong> 계정 식별과 복구를 위해 수집됩니다.</div>
     </section>
 
     <section class="card">
-      <h2>3. 이용 목적</h2>
+      <h2>3. 이모티콘 스튜디오 &amp; 월간 페스티벌 TOP 10</h2>
+      <ul>
+        <li><strong>이모티콘 이미지</strong>: 사용자가 직접 고른 사진 1장 또는 그림판으로 그린 그림을 256×256 정사각형 PNG(데이터 URL)로 변환해 저장합니다. 고른 사진은 이모티콘으로 변환하는 데에만 쓰이며, 사진첩의 다른 사진에는 접근하지 않습니다.</li>
+        <li><strong>이름·문구</strong>: 이모티콘 이름과 짧은 문구(캡션)를 함께 저장합니다.</li>
+        <li><strong>공개 범위</strong>: 이번 달 페스티벌에 출품하면 이모티콘·이름·문구·받은 투표 수가 모든 이용자에게 공개되고, 출품하지 않으면 나만 보는 보관함에만 저장됩니다.</li>
+        <li><strong>투표·보관함</strong>: 페스티벌 출품작에 투표하거나 내 보관함에 담을 수 있고, 내 투표·보관함 기록이 저장됩니다. 투표는 취소할 수 있으며, 월간 인기순 TOP 10 랭킹을 집계하는 데에만 사용됩니다.</li>
+        <li><strong>신고 기록</strong>: 불편한 출품작은 신고할 수 있으며, 신고 대상·신고 사유·작성 내용이 다른 신고 기록과 같은 방식으로 저장됩니다.</li>
+        <li><strong>일·돈·직급 금칙어</strong>: 이모티콘 이름과 문구에도 메시지와 같은 금칙어 규칙이 앱과 서버에서 모두 적용되어, 직급·직책·회사·일·돈 표현이 담긴 이모티콘은 저장하거나 출품할 수 없습니다.</li>
+      </ul>
+      <div class="note">내가 만든 이모티콘은 이모티콘 탭의 보관함에서 언제든 직접 삭제할 수 있고, 계정을 삭제하면 내가 만든 이모티콘(출품작 포함)과 그에 연결된 투표·담기 기록도 함께 삭제됩니다.</div>
+    </section>
+
+    <section class="card">
+      <h2>4. 이용 목적</h2>
       <ul>
         <li>소셜 로그인 계정 식별, 기기 변경·앱 재설치 시 프로필·대화방 백업 및 복구</li>
         <li>대화방 생성·초대 코드 입장 및 실시간 메시지 전달·표시</li>
-        <li>직급·직책·회사·일·돈 관련 표현을 서버에서도 걸러내 따뜻한 대화 공간을 지키는 기능</li>
+        <li>직급·직책·회사·일·돈 관련 표현을 서버에서도 걸러내 따뜻한 대화 공간을 지키는 기능(메시지와 이모티콘 이름·문구 포함)</li>
+        <li>이모티콘 제작·보관, 월간 페스티벌 출품·투표·TOP 10 랭킹 집계</li>
         <li>신고 접수·확인 및 차단한 상대의 메시지·대화방 숨김 처리</li>
         <li>계정·데이터 삭제 요청 처리</li>
       </ul>
@@ -147,7 +240,7 @@
     </section>
 
     <section class="card">
-      <h2>4. 보관 기간과 파기</h2>
+      <h2>5. 보관 기간과 파기</h2>
       <p>수집한 정보는 <strong>회원 탈퇴(계정 삭제) 시 지체 없이 완전히 삭제</strong>됩니다. 사용자는 앱 안에서 언제든 직접 삭제할 수 있습니다.</p>
       <ol class="steps">
         <li>앱 하단 <strong>설정</strong> 탭으로 이동</li>
@@ -157,69 +250,72 @@
       <p>삭제되는 범위는 다음과 같습니다.</p>
       <ul>
         <li>내가 보낸 메시지</li>
-        <li>내 프로필(닉네임·@아이디)과 대화방 참여 정보</li>
+        <li>내 프로필(닉네임·@아이디·프로필 사진)과 대화방 참여 정보</li>
         <li>내가 만든 방 중 남은 사람이 없는 빈 대화방</li>
+        <li>내가 만든 이모티콘(페스티벌 출품작 포함)과 그에 연결된 투표·보관함 담기 기록</li>
         <li>내 신고·차단 기록</li>
-        <li>온리유톡 로그인 계정 자체(익명 계정 또는 소셜 로그인으로 만든 온리유톡 계정)</li>
+        <li>온리유톡 로그인 계정 자체(카카오·구글·네이버 소셜 로그인으로 만든 온리유톡 계정)</li>
       </ul>
       <div class="note">계정을 삭제해도 <strong>카카오·구글·네이버 계정 자체는 삭제되지 않아요.</strong> 온리유톡에 저장된 정보만 지워지며, 이후 같은 소셜 계정으로 다시 로그인하면 새 프로필부터 시작합니다.<br />앱을 삭제(제거)했는데 계정 데이터도 함께 지우고 싶다면, 아래 문의 이메일로 <strong>닉네임과 @아이디(또는 로그인한 소셜 계정의 이메일)</strong>를 알려 주세요. 본인 확인 후 해당 계정의 데이터를 삭제해 드립니다.</div>
     </section>
 
     <section class="card">
-      <h2>5. 제3자 제공 및 처리 위탁</h2>
+      <h2>6. 제3자 제공 및 처리 위탁</h2>
       <p>온리유톡은 이용자의 정보를 광고·판매 목적으로 제3자에게 제공하지 않습니다. 서비스 운영과 소셜 로그인을 위해 아래 서비스를 이용합니다.</p>
       <table>
         <tr><th>수탁자</th><th>역할</th><th>비고</th></tr>
-        <tr><td>Supabase, Inc.</td><td>데이터베이스·실시간 메시지 전달·인증(익명 및 소셜 로그인 세션)·네이버 로그인 서버 함수 호스팅</td><td>대한민국 서울 리전(ap-northeast-2)</td></tr>
+        <tr><td>Supabase, Inc.</td><td>데이터베이스·실시간 메시지 전달·이모티콘 저장·인증(소셜 로그인 세션)·네이버 로그인 서버 함수 호스팅</td><td>대한민국 서울 리전(ap-northeast-2)</td></tr>
         <tr><td>카카오 주식회사</td><td>카카오 로그인 본인 확인 (이용자가 동의한 닉네임·프로필 사진 등 정보만 제공받음)</td><td>이용자가 카카오 로그인을 선택한 경우에만</td></tr>
         <tr><td>Google LLC</td><td>구글 로그인 본인 확인 (이용자가 동의한 이메일·기본 프로필 정보만 제공받음)</td><td>이용자가 구글 로그인을 선택한 경우에만</td></tr>
         <tr><td>NAVER 주식회사</td><td>네이버 로그인 본인 확인 (이용자가 동의한 이메일·닉네임만 제공받음, 전화번호 미요청)</td><td>이용자가 네이버 로그인을 선택한 경우에만</td></tr>
       </table>
-      <p>데이터는 전송 구간 암호화(HTTPS·WSS)로 보호되며, 데이터베이스에는 행 수준 보안(RLS)을 적용해 본인이 속한 대화방의 내용과 본인의 신고·차단 기록만 읽고 쓸 수 있습니다. 소셜 로그인은 각 제공자의 안전한 로그인 화면에서 진행되며, 온리유톡은 비밀번호를 받지 않습니다.</p>
+      <p>데이터는 전송 구간 암호화(HTTPS·WSS)로 보호되며, 데이터베이스에는 행 수준 보안(RLS)을 적용해 본인이 속한 대화방의 내용과 본인의 신고·차단 기록만 읽고 쓸 수 있습니다. 페스티벌 출품작은 모든 이용자가 볼 수 있지만, 출품하지 않은 이모티콘과 투표·보관함 기록은 본인만 볼 수 있습니다. 소셜 로그인은 각 제공자의 안전한 로그인 화면에서 진행되며, 온리유톡은 비밀번호를 받지 않습니다.</p>
       <p>법령에 따라 수사기관 등의 적법한 요청이 있는 경우를 제외하고는 어떤 경우에도 외부에 제공하지 않습니다.</p>
     </section>
 
     <section class="card">
-      <h2>6. 이용자의 권리</h2>
+      <h2>7. 이용자의 권리</h2>
       <ul>
-        <li>설정 탭에서 언제든 닉네임·@아이디를 바꿀 수 있습니다.</li>
-        <li>설정 → <strong>계정 연결 & 백업 상태</strong> 에서 현재 로그인 상태(카카오·구글·네이버 연결됨 / 체험 계정)를 확인하고, 소셜 계정으로 로그인해 백업할 수 있습니다.</li>
-        <li>대화방 메뉴(⋮) 또는 메시지에서 상대를 <strong>신고</strong>하거나 <strong>차단</strong>할 수 있고, 설정 → <strong>차단 목록 관리</strong>에서 차단을 해제할 수 있습니다.</li>
+        <li>설정 탭에서 언제든 닉네임·@아이디·프로필 사진을 바꿀 수 있습니다.</li>
+        <li>설정 → <strong>계정 연결 &amp; 백업 상태</strong> 에서 현재 로그인 상태(카카오·구글·네이버 연결됨)를 확인하고, 소셜 계정을 연결해 백업할 수 있습니다.</li>
+        <li>이모티콘 탭에서 내가 만든 이모티콘을 삭제하거나 페스티벌에서 담은 이모티콘을 보관함에서 뺄 수 있습니다.</li>
+        <li>대화방 메뉴(⋮) 또는 메시지·페스티벌 출품작에서 상대나 이모티콘을 <strong>신고</strong>하거나 상대를 <strong>차단</strong>할 수 있고, 설정 → <strong>차단 목록 관리</strong>에서 차단을 해제할 수 있습니다.</li>
         <li>설정 → <strong>내 계정·데이터 삭제</strong>로 계정과 모든 데이터를 즉시 삭제할 수 있습니다.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>7. 아동·청소년의 개인정보</h2>
-      <p>온리유톡은 전화번호 등 개인을 특정할 수 있는 정보를 수집하지 않으며, 이메일 주소·닉네임은 소셜 로그인을 선택한 경우에만 최소한으로 받습니다. 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 보호자가 자녀의 이용을 확인하고 데이터 삭제를 원하시는 경우 아래 문의 이메일로 연락해 주시면 해당 계정을 확인해 삭제해 드립니다.</p>
+      <h2>8. 아동·청소년의 개인정보</h2>
+      <p>온리유톡은 전화번호 등 개인을 특정할 수 있는 정보를 수집하지 않으며, 이메일 주소·닉네임은 소셜 로그인 시에만 최소한으로 받습니다. 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 보호자가 자녀의 이용을 확인하고 데이터 삭제를 원하시는 경우 아래 문의 이메일로 연락해 주시면 해당 계정을 확인해 삭제해 드립니다.</p>
     </section>
 
     <section class="card">
-      <h2>8. 안전성 확보 조치</h2>
+      <h2>9. 안전성 확보 조치</h2>
       <ul>
         <li>비밀번호를 저장하지 않음 (소셜 로그인은 제공자 인증 화면에서 진행되고, 온리유톡은 비밀번호를 받지 않음)</li>
         <li>소셜 로그인은 외부 브라우저에서 진행된 뒤 일회용 딥링크로만 앱에 전달되며, 네이버 로그인 서버 함수의 비밀 키(service_role·Client Secret)는 서버에만 있고 앱에는 포함되지 않음</li>
-        <li>데이터베이스 행 수준 보안(RLS): 본인 데이터만 접근 가능</li>
+        <li>데이터베이스 행 수준 보안(RLS): 본인 데이터만 접근 가능 (페스티벌 출품작은 전체 공개, 미출품 이모티콘·투표·보관함 기록은 본인만)</li>
+        <li>이모티콘 이름·문구는 앱과 서버(데이터베이스 트리거)에서 모두 금칙어를 검사해 차단</li>
         <li>계정 삭제 기능은 본인(로그인한 사용자)만 실행할 수 있도록 서버에서 강제</li>
         <li>모든 통신 구간 암호화(HTTPS·WSS)</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>9. 개인정보처리방침의 변경</h2>
+      <h2>10. 개인정보처리방침의 변경</h2>
       <p>내용이 바뀌면 앱 업데이트 노트와 이 페이지에 최소 7일 전에 알리며, 중요한 변경은 앱 안에서 다시 안내합니다. 변경 전에 수집한 정보는 변경된 방침에 따라 이용하지 않으며, 이용자가 동의하지 않는 경우 언제든 계정을 삭제할 수 있습니다.</p>
     </section>
 
     <section class="card">
-      <h2>10. 문의처</h2>
+      <h2>11. 문의처</h2>
       <p>개인정보에 관한 문의·삭제 요청은 아래로 연락해 주세요.</p>
       <ul>
         <li>앱 이름: <strong>온리유톡(OnlyYouTalk)</strong> · 패키지명: <code>com.onlyyoutalk.app</code></li>
-        <li>이메일: <a href="mailto:eu7lucky@muse.ai">eu7lucky@muse.ai</a></li>
+        <li>이메일: <a href="mailto:eu.7lucky@gmail.com">eu.7lucky@gmail.com</a></li>
       </ul>
     </section>
 
-    <footer>© 2026 OnlyYouTalk. 이 페이지는 온리유톡 앱과 같은 따뜻한 마음으로 쓰였습니다.</footer>
+    <footer>© 2026 OnlyYouTalk. 이 페이지는 온리유톡 앱과 같은 보랏빛 밤하늘 마음으로 쓰였습니다.</footer>
   </div>
 </body>
 </html>
