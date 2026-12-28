@@ -144,8 +144,10 @@
     }
     table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
     th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 9px 8px; vertical-align: top; }
-    th { color: var(--muted); font-weight: 700; white-space: nowrap; }
+    th { color: var(--muted); font-weight: 700; }
     td { color: var(--text); }
+    th:first-child, td:first-child { width: 27%; min-width: 120px; }
+    @media (max-width: 520px) { th:first-child, td:first-child { width: 31%; min-width: 92px; } th, td { padding: 8px 5px; } }
     .ok { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--mint-soft); color: var(--mint); font-size: 12px; font-weight: 800; margin-right: 4px; }
     .no { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--rose-soft); color: var(--rose); font-size: 12px; font-weight: 800; margin-right: 4px; }
     a { color: var(--lav); font-weight: 700; text-decoration: none; }
